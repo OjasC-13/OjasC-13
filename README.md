@@ -18,7 +18,7 @@ Aspiring developer and tech enthusiast, curious about AI, code and building thin
 
 ## 📊 GitHub stats
 <p>
-  <img src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=radical" />
+  <img src="https://github-readme-stats.vercel.app/api?username=OjasC-13&show_icons=true&theme=radical" />
 </p>
 
 ## 📫 Reach me
