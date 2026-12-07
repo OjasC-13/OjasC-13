@@ -1,4 +1,4 @@
-# Hi, I'm [Ojas Choudhari] 👋
+# Hi, I'm Ojas Choudhari 👋
 
 Aspiring developer and tech enthusiast, curious about AI, code and building things that work.
 
